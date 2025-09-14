@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tempify - Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>🌡 Tempify</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="converter.html" class="active">Converter</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h2>Temperature Converter</h2>
+
+    <input type="number" id="temperature" placeholder="Enter temperature">
+
+    <select id="unit">
+      <option value="C">Celsius</option>
+      <option value="F">Fahrenheit</option>
+      <option value="K">Kelvin</option>
+    </select>
+
+    <div class="buttons">
+      <button id="resetBtn">Reset</button>
+    </div>
+
+    <div class="result" id="result">Converted value will appear here...</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
